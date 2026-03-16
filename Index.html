@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Travel Destination Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Travel Destination Manager</h2>
+
+        <div class="form-box">
+            <h3>Enter Destination</h3>
+
+            <input type="text" id="name" placeholder="Destination Name">
+
+            <textarea id="country" placeholder="Country"></textarea>
+
+            <button onclick="addDestination()">Add Destination</button>
+
+        </div>
+
+        <h3>Destination List</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Country</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="destinationList"></tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

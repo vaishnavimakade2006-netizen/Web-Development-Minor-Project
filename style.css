@@ -1,0 +1,84 @@
+body {
+    font-family: Arial;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/025/871/534/small_2x/travel-destination-background-and-template-design-with-travel-destinations-and-famous-landmarks-and-attractions-for-tourism-let-s-go-travel-illustration-vector.jpg);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    animation: zoomBg 6s infinite alternate;
+}
+
+@keyframes zoomBg{
+    0%{
+    background-size:100%;
+    }
+    100%{
+        background-size:120%;
+    }
+}
+
+
+.container {
+    width: 500px;
+    text-align: center;
+    font-family: cursive;
+}
+
+.form-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+    text-align: justify;
+    font-family: cursive;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2d6cdf;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+th,
+td {
+    padding: 8px;
+}
+
+.edit {
+    background: rgb(225, 138, 198);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.delete {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
